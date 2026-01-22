@@ -1,0 +1,8 @@
+{
+  "name": "Copy of JS Master ",
+  "description": "A comprehensive JavaScript learning chatbot that guides you from basic syntax to advanced engineering concepts with a day-by-day roadmap and interactive tasks.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
